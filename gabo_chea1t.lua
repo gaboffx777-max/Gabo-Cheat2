@@ -139,18 +139,18 @@ else
 end
 
 local Window = WindUI:CreateWindow({
-    Title = "GABO HUB CHEAT",
-    Author = "GABO HUB CHEAT",
+    Title = "PROFANADOS HUB ",
+    Author = "PROFANADOS HUB ",
     Folder = "Nexvyr_WindUI",
     Acrylic = false,
     Transparent = false,
     NewElements = true,
     HideSearchBar = false,
-    Background = "rbxthumb://type=Asset&id=14653905878&w=420&h=420",
+    Background = "https://i.pinimg.com/736x/d4/62/9a/d4629a5b3cfd89edfeefb5b63478e14b.jpg",
     BackgroundImageTransparency = 0.35,
     OpenButton = {
         Title = "GABO HUB CHEAT",
-        Icon = "rbxthumb://type=Asset&id=118232139384203&w=420&h=420",
+        Icon = "https://i.pinimg.com/736x/d4/62/9a/d4629a5b3cfd89edfeefb5b63478e14b.jpg",
         IconSize = 9,
         CornerRadius = UDim.new(1),
         StrokeThickness = 2,
@@ -3640,7 +3640,7 @@ Tabs.Com:Paragraph({
 Tabs.Com:Paragraph({
     Title = "Únete al servidor de Discord",
     Desc = "Haz clic en el botón de abajo para copiar el link de invitación de Discord.",
-    Thumbnail = "rbxthumb://type=Asset&id=134340713001451&w=420&h=420",
+    Thumbnail = "https://i.pinimg.com/736x/d4/62/9a/d4629a5b3cfd89edfeefb5b63478e14b.jpg",
     ThumbnailSize = 128,
     Buttons = {
         {
@@ -3648,7 +3648,7 @@ Tabs.Com:Paragraph({
             Callback = function()
                 pcall(function()
                     if setclipboard then
-                        local _ds = "https://discord.gg/Atb88Bea8"
+                        local _ds = "https://discord.gg/sGEpUebgR"
                         setclipboard(_ds)
                         game:GetService("StarterGui"):SetCore("SendNotification", {
                             Title = "Link Copiado!",
@@ -3691,10 +3691,10 @@ local notesPara = nil
 
 Tabs.Owners:Section({ Title = "CREADOR OFICIAL", Icon = "solar:crown-bold" })
 
-ownersPara = Tabs.Owners:Paragraph({
-    Title = "<b>KEVEN HUB</b>",
-        Desc = "<font color='#FFD700'><b>[FOUNDER]</b></font> <b>KEVEN HUB</b>\nFundador y creador del proyecto KEVEN HUB",
-    Image = "rbxthumb://type=Asset&id=14653905878&w=420&h=420",
+ownersPara = Tabs.Owner:Paragraph({
+    Title = "<b>GABITO HUB</b>",
+        Desc = "<font color='#FFD700'><b>[FOUNDER]</b></font> <b>GaboMods </b>\nFundador y creador del proyecto KEVEN HUB",
+    Image = "https://i.pinimg.com/736x/d4/62/9a/d4629a5b3cfd89edfeefb5b63478e14b.jpg",
     ImageSize = 72
 })
 
@@ -3702,7 +3702,7 @@ Tabs.Owners:Section({ Title = "NOTAS", Icon = "solar:document-text-bold" })
 
 notesPara = Tabs.Owners:Paragraph({
     Title = "MENSAJE DEL CREADOR",
-    Desc = "Hola, bienvenido a KEVEN HUB. Gracias por usar KEVEN HUB y apoyar sus futuras actualizaciones."
+    Desc = "Hola, bienvenido a GABITO HUB,Gracias por usar GABITO HUB y apoyarnos en este proyecto."
 })
 
 Tabs.Guardado:Section({ Title = "Gestor de Configs", Icon = "solar:diskette-bold" })
